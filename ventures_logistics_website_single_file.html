@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ventures Logistics — Canada & USA Truck Dispatch</title>
+  <meta name="description" content="Ventures Logistics — Professional truck dispatch across Canada & USA. Dispatch, routing, driver support, load matching.">
+  <style>
+    :root{--accent:#1e88e5;--dark:#111827;--muted:#6b7280;--bg:#f8fafc}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; color:var(--dark); background:var(--bg);}
+    a{color:var(--accent); text-decoration:none}
+    header{background:#fff; box-shadow:0 2px 6px rgba(17,24,39,.06);}
+    .container{max-width:1100px; margin:0 auto; padding:28px 20px}
+    nav{display:flex; align-items:center; justify-content:space-between}
+    .brand{display:flex; gap:14px; align-items:center}
+    .logo{width:68px; height:48px; display:block}
+    .nav-links{display:flex; gap:18px; align-items:center}
+    .cta{background:var(--accent); color:#fff; padding:10px 14px; border-radius:8px}
+
+    .hero{display:flex; gap:32px; align-items:center; padding:48px 20px}
+    .hero-left{flex:1}
+    .eyebrow{font-weight:600; color:var(--accent); letter-spacing:.6px}
+    h1{font-size:34px; margin:12px 0 8px}
+    p.lead{color:var(--muted); margin:0 0 18px}
+    .quick-contact{display:flex; gap:12px; margin-top:16px}
+    .phone, .mail{background:#fff; padding:10px 12px; border-radius:8px; box-shadow:0 1px 3px rgba(17,24,39,.04);}
+
+    .hero-right{flex:1; text-align:center}
+    .truck-illustration{max-width:420px; width:100%; height:auto}
+
+    .grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin:28px 0}
+    .card{background:#fff; padding:18px; border-radius:12px; box-shadow:0 1px 4px rgba(17,24,39,.04)}
+    .card h3{margin:0 0 8px}
+    .card p{margin:0; color:var(--muted)}
+
+    footer{padding:28px 20px; color:var(--muted)}
+    .footer-grid{display:flex; gap:24px; justify-content:space-between; align-items:center}
+
+    /* responsive */
+    @media (max-width:880px){
+      .hero{flex-direction:column; text-align:center}
+      .grid{grid-template-columns:1fr}
+      nav{padding:10px 0}
+      .nav-links{display:none}
+    }
+
+    /* small utilities */
+    .muted{color:var(--muted)}
+    .btn{display:inline-block; padding:10px 14px; border-radius:8px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">
+          <!-- Inline SVG truck logo (scalable, editable) -->
+          <svg class="logo" viewBox="0 0 64 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="g" x1="0" x2="1">
+                <stop offset="0" stop-color="#1e88e5" />
+                <stop offset="1" stop-color="#0ea5a1" />
+              </linearGradient>
+            </defs>
+            <rect width="64" height="48" rx="6" fill="url(#g)" opacity="0.08"/>
+            <g transform="translate(6,10)">
+              <rect x="0" y="6" width="34" height="10" rx="2" fill="#1e293b" opacity="0.95"/>
+              <rect x="34" y="2" width="14" height="14" rx="1.6" fill="#1e293b"/>
+              <circle cx="10" cy="20" r="4" fill="#111827"/>
+              <circle cx="30" cy="20" r="4" fill="#111827"/>
+            </g>
+          </svg>
+          <div>
+            <div style="font-weight:700; font-size:16px">Ventures Logistics</div>
+            <div class="muted" style="font-size:12px">Canada & USA — Truck Dispatch</div>
+          </div>
+        </div>
+        <div class="nav-links">
+          <a href="#services">Services</a>
+          <a href="#coverage">Coverage</a>
+          <a href="#contact">Contact</a>
+          <a class="cta" href="mailto:jeffhudson660@gmail.com">Get Started</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="home">
+      <div class="hero-left">
+        <div class="eyebrow">Reliable • Efficient • Cross-Border</div>
+        <h1>Truck Dispatch & Logistics Across Canada and the USA</h1>
+        <p class="lead">Ventures Logistics offers professional dispatch services, load planning, real-time tracking, and driver support for owner-operators and fleets. Fast onboarding, transparent rates, and round-the-clock support.</p>
+        <div class="quick-contact">
+          <a class="phone" href="tel:+13073816974" aria-label="Call Jeff Hudson">📞 +1 (307) 381-6974</a>
+          <a class="mail" href="mailto:jeffhudson660@gmail.com">✉️ jeffhudson660@gmail.com</a>
+        </div>
+        <div style="margin-top:18px">
+          <a class="btn" href="#contact">Request Dispatch</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <!-- Decorative truck SVG / hero image - replace with photo if you have one -->
+        <svg class="truck-illustration" viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Truck illustration">
+          <rect width="800" height="500" rx="20" fill="#fff"/>
+          <g transform="translate(40,120)">
+            <rect x="0" y="40" width="520" height="120" rx="12" fill="#e6eef9"/>
+            <rect x="420" y="0" width="120" height="100" rx="12" fill="#cfeef0"/>
+            <circle cx="120" cy="180" r="40" fill="#111827"/>
+            <circle cx="400" cy="180" r="40" fill="#111827"/>
+            <text x="40" y="90" font-family="sans-serif" font-size="30" fill="#0f172a">Ventures Logistics</text>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <section id="services" style="margin-top:12px">
+      <div style="display:flex; justify-content:space-between; align-items:center">
+        <h2 style="margin:0">Our Services</h2>
+        <div class="muted" style="font-size:14px">Serving all provinces & states — cross-border specialists</div>
+      </div>
+
+      <div class="grid" style="margin-top:16px">
+        <div class="card">
+          <h3>Dispatch & Load Matching</h3>
+          <p>We find the best-paying loads, negotiate rates, and schedule pickups/deliveries to maximize your revenue and reduce empty miles.</p>
+        </div>
+        <div class="card">
+          <h3>Route Planning & ELD Support</h3>
+          <p>Optimized routing for time and fuel, plus ELD/CPMS integration and documentation support for cross-border trips.</p>
+        </div>
+        <div class="card">
+          <h3>24/7 Driver Support</h3>
+          <p>Dispatchers and support staff available around the clock for re-routes, paperwork, and emergencies.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="coverage" style="margin-top:18px">
+      <h2>Coverage</h2>
+      <p class="muted">We operate across Canada and the USA — major lanes, regional, and dedicated runs. Customs-aware and experienced with border procedures.</p>
+      <div style="margin-top:12px; background:#fff; padding:14px; border-radius:10px; box-shadow:0 1px 4px rgba(17,24,39,.04)">
+        <!-- Placeholder map graphic - replace with an interactive map if desired -->
+        <svg viewBox="0 0 800 200" style="width:100%;height:160px;border-radius:8px; overflow:hidden; display:block">
+          <rect width="800" height="200" fill="#f1f5f9"/>
+          <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#94a3b8" font-size="18">Coverage map placeholder — Canada & USA</text>
+        </svg>
+      </div>
+    </section>
+
+    <section id="how" style="margin-top:18px;">
+      <h2>How it works</h2>
+      <ol class="muted" style="padding-left:18px">
+        <li><strong>Contact:</strong> Call or email Jeff to discuss your fleet or single truck needs.</li>
+        <li><strong>Onboard:</strong> Quick onboarding — setup dispatch preferences, ELD, and payment terms.</li>
+        <li><strong>Dispatch:</strong> We match loads, negotiate rates, and handle routing and paperwork.</li>
+        <li><strong>Support:</strong> 24/7 dispatcher support and weekly settlements.</li>
+      </ol>
+    </section>
+
+    <section id="contact" style="margin-top:22px">
+      <h2>Contact & Onboarding</h2>
+      <p class="muted">Owner / Operator: <strong>Jeff Hudson</strong></p>
+      <div style="display:flex; gap:18px; flex-wrap:wrap;">
+        <div style="flex:1; min-width:260px; background:#fff; padding:16px; border-radius:10px; box-shadow:0 1px 4px rgba(17,24,39,.04)">
+          <h3>Get in touch</h3>
+          <p>Call: <a href="tel:+13073816974">+1 (307) 381-6974</a><br>Email: <a href="mailto:jeffhudson660@gmail.com">jeffhudson660@gmail.com</a></p>
+          <p>Or quickly send a request:</p>
+          <!-- Simple contact form that opens mail client. For a working form, replace action with server endpoint. -->
+          <form action="mailto:jeffhudson660@gmail.com" method="post" enctype="text/plain">
+            <label style="display:block; margin-bottom:8px">Your name<br><input name="name" style="width:100%; padding:8px; margin-top:6px;" required></label>
+            <label style="display:block; margin-bottom:8px">Phone<br><input name="phone" style="width:100%; padding:8px; margin-top:6px;"></label>
+            <label style="display:block; margin-bottom:8px">Message<br><textarea name="message" rows="4" style="width:100%; padding:8px; margin-top:6px;"></textarea></label>
+            <button type="submit" style="padding:10px 14px; border-radius:8px; background:var(--accent); color:#fff; border:none">Send message</button>
+          </form>
+        </div>
+
+        <div style="flex:1; min-width:260px; background:#fff; padding:16px; border-radius:10px; box-shadow:0 1px 4px rgba(17,24,39,.04)">
+          <h3>Quick details</h3>
+          <ul class="muted">
+            <li>Company: <strong>Ventures Logistics</strong></li>
+            <li>Owner: <strong>Jeff Hudson</strong></li>
+            <li>Phone: <strong>+1 (307) 381-6974</strong></li>
+            <li>Email: <strong>jeffhudson660@gmail.com</strong></li>
+            <li>Service area: <strong>Canada & USA</strong></li>
+          </ul>
+          <p style="margin-top:8px; font-size:13px;">Notes: This single-file site includes inline SVG logos and placeholders. Replace the SVG hero with a photographic logo or truck image by inserting an &lt;img&gt; tag where needed.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div style="font-weight:700">Ventures Logistics</div>
+          <div class="muted" style="font-size:13px">© <span id="year"></span> Ventures Logistics — All rights reserved.</div>
+        </div>
+        <div class="muted" style="font-size:13px">Owner: Jeff Hudson • <a href="mailto:jeffhudson660@gmail.com">jeffhudson660@gmail.com</a> • <a href="tel:+13073816974">+1 (307) 381-6974</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // small helper: set year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
